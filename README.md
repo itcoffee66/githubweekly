@@ -10,6 +10,22 @@ GitHub一周热点汇总，每周分享热门项目，B站、YouTube发布视频
 
 
 ### 往期内容
+
+- 第139期：[开源账本从 Maybe 到 Sure，大象和金鱼评审插件](_weekly/139.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/139.html)
+- 第138期：[开源版 Grok Bot、多 Agent 编程工作台](_weekly/138.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/138.html)
+- 第137期：[DeepSeek 超级 Agent 怎么工作？](_weekly/137.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/137.html)
+- 第136期：[小显卡也能运行 DeepSeek](_weekly/136.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/136.html)
+- 第135期：[艺术家的 IDE、AI 生成原生 PPT](_weekly/135.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/135.html)
+- 第134期：[WebGPU 特效组件库、AI 逆向工具](_weekly/134.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/134.html)
+- 第133期：[给 AI Agent 开家公司、让 Agent 剪视频](_weekly/133.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/133.html)
+- 第132期：[Jev 开源复刻、Agent 安全审计](_weekly/132.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/132.html)
+- 第131期：[飞书 CLI、本地跑超大模型](_weekly/131.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/131.html)
+- 第130期：[生成可信的架构图、实时地球观测](_weekly/130.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/130.html)
+- 第129期：[一间 Agent 的办公室、Codex Harness](_weekly/129.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/129.html)
+- 第128期：[图片生成 3D 模型、现代化 Linux](_weekly/128.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/128.html)
+- 第127期：[DeepSeek Agent Harness、自进化编程 Agent](_weekly/127.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/127.html)
+- 第126期：[全模态视频模型、低显存大模型](_weekly/126.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/126.html)
+- 第125期：[从零实现技术合集、离线蓝牙聊天](_weekly/125.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/125.html)
 - 第124期：[Kimi K3](_weekly/124.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/124.html)
 - 第123期：[长音频转写分离](_weekly/123.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/123.html)
 - 第122期：[AI求职助手](_weekly/122.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/122.html)

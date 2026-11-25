@@ -29,3 +29,6 @@ Thumbs.db
 
 # 本地同步脚本
 scripts/sync-weekly-to-feishu.sh
+
+# 本地生成素材
+/output/
