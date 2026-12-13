@@ -11,6 +11,8 @@ GitHub一周热点汇总，每周分享热门项目，B站、YouTube发布视频
 
 ### 往期内容
 
+- 第141期：[微软的极简 harness、AI 视频切片和多 Agent 并发编排](_weekly/141.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/141.html)
+- 第140期：[视频模型的 DeepSeek 时刻，是吹的吗？](_weekly/140.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/140.html)
 - 第139期：[开源账本从 Maybe 到 Sure，大象和金鱼评审插件](_weekly/139.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/139.html)
 - 第138期：[开源版 Grok Bot、多 Agent 编程工作台](_weekly/138.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/138.html)
 - 第137期：[DeepSeek 超级 Agent 怎么工作？](_weekly/137.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/137.html)
