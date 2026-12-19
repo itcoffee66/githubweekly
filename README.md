@@ -11,6 +11,7 @@ GitHub一周热点汇总，每周分享热门项目，B站、YouTube发布视频
 
 ### 往期内容
 
+- 第142期：[开源版 Skydive、让 AI 少写代码的 Skill、用 Rust 重写的《我的世界》](_weekly/142.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/142.html)
 - 第141期：[微软的极简 harness、AI 视频切片和多 Agent 并发编排](_weekly/141.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/141.html)
 - 第140期：[视频模型的 DeepSeek 时刻，是吹的吗？](_weekly/140.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/140.html)
 - 第139期：[开源账本从 Maybe 到 Sure，大象和金鱼评审插件](_weekly/139.md)  | [在线阅读](https://itcoffee66.github.io/githubweekly/139.html)
